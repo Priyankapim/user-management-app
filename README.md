@@ -17,6 +17,7 @@ It includes features for normal users and admin users such as registration, logi
 This project task/idea was assigned by Anand Agrawal
 - GitHub: anandagrawal26
 - Email: akagrawal26@gmail.com
+  
 Project completed and implemented by Priyanka Pimpariya
 - GitHub: Priyankapim
 
