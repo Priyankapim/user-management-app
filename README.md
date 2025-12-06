@@ -2,6 +2,7 @@
 
 This is a **User Management Application** built with **Spring Boot**, **Spring Security**, **JWT Authentication**, **Email Verification**, and **Role-based Authorization**.  
 It includes features for normal users and admin users such as registration, login, logout, email verification, password reset, and token-based authentication.
+Tech Stack: Spring Boot, Spring Security, JWT, Java, PostgreSQL, Email OTP
 
 ## Features
 
